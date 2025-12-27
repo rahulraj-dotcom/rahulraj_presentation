@@ -157,7 +157,7 @@ body{
     border-bottom: 5px solid white;
 }
 
-#section5{
+#section55{
     width: 100%;
     height: 100vh;
     background-image: url(https://media.istockphoto.com/id/1425164210/photo/glass-morphism-dollar-lightbulb-icon-with-colorful-gradient-light-on-dark.jpg?s=612x612&w=0&k=20&c=kGmDJgArE6jugY9cr39ELIS7L23nABLL8ohR8qVwGB0=);
@@ -236,29 +236,31 @@ body{
     background-position: center;
     background-repeat: no-repeat;
     background-size:cover;
-    padding: 7vw 10vw;
     border-bottom: 5px solid white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
 }
 
 #section11 h1{
-    font-size: 6vw;
-    padding-left: 7vw;
+    font-size: 5.5vw;
     text-align: center;
     font-weight: 900;
 }
 #section11 h1 span{
     font-weight: 900;
-    margin-left: 10vw;
     text-transform: uppercase;
     -webkit-text-stroke: rgba(255, 255, 255, 0.488) 3px ;
     -webkit-text-fill-color: rgb(51, 128, 0);
     border-bottom: 4px solid orangered;
+    text-align: center;
 }
 
 #section11 h2{
-    padding-top: 9vw;
     font-size: 9vw;
     padding-left: 5vw;
+    padding-top: 2vw;
     font-weight: 900;
     text-transform: uppercase;
     -webkit-text-stroke: white 3px ;
